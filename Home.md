@@ -118,17 +118,8 @@ Palavras-Chave:  Brasil; tecnologia; sistema informatizado;
 
 
 
-
-
-
-
-
-
-
-
-
-
 **Abstract**
+
 This paper presents the development of a computerized system designed to provide information about Brazil. The system brings together content related to the country´s history, culture, cuisine, sports, traditional dances, popular festivals, curiosities, linguistic diversity, and other aspects that represent the national identity. The system was developed to facilitate access to knowledge while promoting the appreciation of Brazil´s historical and cultural heritage through technology.
 Keywords: Brazil; technology; computerized system;
 
@@ -138,6 +129,8 @@ Keywords: Brazil; technology; computerized system;
 
 
 **SUMÁRIO**
+
+
 1.Introdução......................................................................................................6
 2.Folclore........................................................................................................7
 3.Comidas Tipicas.................................................................................................10
@@ -204,13 +197,17 @@ Reforçar respeito à floresta, rios e animais
 
 **Boitatá**
       Uma cobra imensa coberta de chamas que por onde passa, um rastro de fogo se forma. Seus olhos são duas brasas que tudo enxerga, e aquele que ousar olhar em seus olhos, cego ficará. Semelhante ao Curupira também é um guardião das florestas e animais, e pune aqueles que quiserem realizar maldades em seu território. Seu nome possuí origem do tupi mboi = (cobra) + tatá (fogo). “Cobra de Fogo” Uma das lendas mais antigas do Brasil.
-Iara
+
+**Iara**
       Uma mulher de beleza sobrenatural, metade humana e metade peixe. Habita os rios e lagos da Amazônia. Possuí pele morena, olhos escuros, cabelos longos negros. Emite um canto irresistível que atraí homens, os levando para o fundo das águas. Seu nome vem do tupi Y = (água) + ara (senhora).
-Lobisomem
+
+**Lobisomem**
       Homem amaldiçoado que se transforma em uma criatura metade lobo e metade humana nas noites de lua cheia. A lenda diz que o sétimo filho homem de uma família será amaldiçoado.
-Cuca
+
+**Cuca**
       Uma bruxa velha com cabeça de jacaré e corpo enrugado. Assombra as crianças más, as sequestrando para onde nunca mais serão vistas. Muito popularizada pelo Monteiro Lobato no Sítio do Picapau Amarelo. A Cuca tem origem na tradição ibérica, um dragão ou monstro com a função de assustar crianças desobedientes.
-Mula sem Cabeça 
+
+**Mula sem Cabeça **
       Mulher transformada em mula por ter se relacionado com um padre. Sua transformação ocorre na noite de quinta para sexta, a desgraçada perde a cabeça e no lugar, brotam chamas que soltam faíscas pelo caminho. A criatura corre sem destino pelos campos, soltando relinchos assustadores. Não possuí uma natureza violenta, mas qualquer um que entrar em seu caminho pode sofrer algum tipo de violência ou enlouquecer.
 
 
@@ -220,48 +217,64 @@ Mula sem Cabeça
 
 
 **Comidas Típicas**
-Bobó de camarão (Bahia)
+
+**Bobó de camarão (Bahia)**
 Prato afro-baiano cremoso feito com camarão fresco, purê de aipim (mandioca) e leite de coco. Temperado com azeite de dendê, pimentão e coentro. A textura aveludada do aipim é o segredo da receita, chegando ao Brasil com os africanos escravizados.
-Brigadeiro (Rio de Janeiro)
+
+**Brigadeiro (Rio de Janeiro)**
 O doce mais amado do Brasil. Feito com leite condensado, manteiga e achocolatado, cozido até o ponto e enrolado em bolinhas cobertas de granulado. Surgiu em 1940 e ganhou o nome em homenagem ao brigadeiro Eduardo Gomes.
-Açaí (Amazônia)
+
+**Açaí (Amazônia)**
 Fruto da palmeira de açaízeiro, típico da Amazônia. Servido como creme espesso e gelado, geralmente com granola, banana e mel. Rico em antioxidantes e energia. Virou febre nacional e global, mas no Pará é consumido salgado com peixe.
-Cocada (Bahia/Nordeste)
+
+**Cocada (Bahia/Nordeste)**
 Doce tradicional feito com coco ralado e açúcar, pode ser branca, queimada ou cremosa. Popular em festas juninas e feiras livres do Nordeste. Cada estado possuí uma variação, com leite, com ovos ou caramelizada.
-Coxinha (São Paulo)
+
+**Coxinha (São Paulo)**
 Salgado em formato de gota recheado com frango desfiado e cream cheese, empanado e frito. Um dos lanches mais populares do Brasil. Há boatos de que seus surgimentos no século XIX foi para aproveitar as sobras de frango da cozinha.
 
-Cuscuz (Nordeste)
+**Cuscuz (Nordeste)**
 Feito de farinha de milho hidratada e cozida no vapor em forma de cuscuzeiro. No Nordeste é um café da manhã clássico, acompanhado de manteiga, queijo, ovos ou carne-sol.
-Feijão Tropeiro (Minas Gerais)
+
+**Feijão Tropeiro (Minas Gerais)**
 Prato robusto mineiro feito com feijão cozido, farinha de mandioca, bacon, linguiça, ovos e couve. O nome vem dos tropeiros, que cozinhavam com ingredientes secos nas longas viagens. Acompanhando arroz e torresmo.
-Empadão (Goiás)
+
+**Empadão (Goiás)**
 Torta farta do cerrado recheada com frango, queijo, palmito e azeitonas, coberta com massa de banha dourada. Prato festivo e generoso, presença obrigatória nas mesas goianas em datas comemorativas.
-Churrasco (Rio Grande do Sul)
+
+**Churrasco (Rio Grande do Sul)**
 Arte gaúcha de assar carnes: costela, picanha, linguiça e muito mais. Na brasa, com sal grosso e paciência. Mais do que uma refeição, é um ritual social. A faca, o espeto e o chimarrão completam a experiência.
-Moqueca (Bahia e Espírito Santo)
+
+**Moqueca (Bahia e Espírito Santo)**
 Ensopado de peixe ou frutos do mar cozidos com tomate, cebola, coentro e pimentão. A versão baiana leva leite de coco e dendê.
-Pão de queijo (Minas Gerais)
+
+**Pão de queijo (Minas Gerais)**
 Bolinho mágico de casca crocante e interior macio e elástico, feito com polvilho azedo e queijo minas.
-Pamonha (Goiás e São Paulo)
+
+**Pamonha (Goiás e São Paulo)**
 Possuí ancestralidade indígena feito com milho verde ralado e leite de coco cozido dentro da própria palha. Pode ser doce ou salgado. Muito popular em festas juninas e no interior.
 
-
-Paçoca (Nordeste e São Paulo)
+**Paçoca (Nordeste e São Paulo)**
 Doce feito de amendoim torrado moído com açúcar e um toque de sal, prensado em formato cilíndrico. Origem indígena, também muito popular em festas juninas.
-Acarajé (Bahia)
+
+**Acarajé (Bahia)**
 Bolinho de feijão-fradinho moído e frito no azeite de dendê, vendido pelas baianas de branco nas ruas de Salvador. Recheado com Vatapá, caruru e camarão seco. De origem africana iorubá, é patrimônio cultural do Brasil.
-Tapioca (Nordeste)
+
+**Tapioca (Nordeste)**
 Disco branco feito de goma de mandioca hidratada, aquecida na chapa sem óleo até grudar. Pode ser doce (coco, banana, chocolate) ou salgada (frango, queijo, carne-de-sol).
-Romeu e Julieta (Minas Gerais)
+
+**Romeu e Julieta (Minas Gerais)**
 Uma combinação romântica de gastronomia brasileira: queijo minas com goiabada cascão. Doce e Salgado em harmonia.
 
 
 
+***
 
 
-História Brasileira
-Origem do Brasil
+
+## **História Brasileira**
+
+**Origem do Brasil**
       A história do Brasil não começa em 1500. Antes da chegada dos portugueses, o território era habitado por uma população estimada entre 2 e 5 milhões de indígenas, divididos em centenas de etnias, principalmente do tronco linguístico Tupi-Guarani no litoral, e Macro-Jê no interior.
 A linha do tempo do país é estruturada em três grandes períodos:
 Período Pré-Colonial e Colônia: (1500 – 1822)
@@ -273,11 +286,12 @@ Período Republicano: (1889 – Atualidade)
 
 
 
-Línguas, Dialetos e Gírias (O Ontem e o Hoje)
+**## Línguas, Dialetos e Gírias (O Ontem e o Hoje)**
       O português falado no Brasil é um organismo vivo, moldado pela mistura do português europeu com línguas indígenas (principalmente o Tupi), línguas africanas (como o Quimbundo e o Iorubá) e as ondas de imigrantes europeus e asiáticos.
 Línguas Antigas e a “Língua Geral”
        Até meados do século XVIII, o português não era a língua mais falada no Brasil. Os jesuítas e colonos usavam a Língua Geral (Nheengatu), uma língua baseada no Tupi que unificava a comunicação no país. Ela só perdeu força quando o Marquês de Pombal a proibiu em 1758, tornando o português obrigatório.
-A Dinâmica Regional: Dialetos e Gírias por Região
+
+**A Dinâmica Regional: Dialetos e Gírias por Região**
       As expressões funcionam como identidades regionais que se transformam com o tempo. A tabela abaixo mostra a evolução linguística das cinco regiões do país, trazendo um termo clássico (antigo) e um de uso moderno (atual) para cada uma:
 Oxente: Origem do Nordeste, Século XIX. Um espanto ou incredibilidade. Semelhante ao “Oh, gente”.
 Trem: Origem de Minas Gerais, Século XIX. Pode ser um objeto ou situação. “Que trem é esse?” = “O que é isso?
@@ -286,7 +300,11 @@ Uai: Origem de Minas Gerais, Século XVIII. Uma surpresa, dúvida ou ênfase.
 Matar a cobra e mostrar o pau: Origem Brasileira, Século XVIII. Provar que fez algo que afirmou ter feito.
 Mó: São Paulo, Século XXI. Indica muito ou bastante.
 
-O Esporte Oficial do País
+
+***
+
+
+**## O Esporte Oficial do País**
       Embora o futebol seja a maior paixão nacional e o esporte mais praticado do país, ele não é o esporte oficial do Brasil por decreto de lei. O esporte que carrega oficialmente o título de Esporte Oficial e Criação Nacional é a Capoeira.
       Status Legal: A Lei nº 7.060 de 1982 e decretos posteriores institucionalizaram a Capoeira como a única modalidade esportiva genuinamente criada no Brasil. Além disso, ela é reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade.
       Nascida no século XVII como uma forma de resistência física e cultural dos africanos escravizados, a capoeira mistura arte marcial, esporte, cultura popular e música.
