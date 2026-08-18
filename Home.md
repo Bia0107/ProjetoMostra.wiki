@@ -154,7 +154,7 @@ Palavras-Chave:  Brasil; tecnologia; sistema informatizado;
 
 
 
-# Abstract
+## Abstract
 This paper presents the development of a computerized system designed to provide information about Brazil. The system brings together content related to the country´s history, culture, cuisine, sports, traditional dances, popular festivals, curiosities, linguistic diversity, and other aspects that represent the national identity. The system was developed to facilitate access to knowledge while promoting the appreciation of Brazil´s historical and cultural heritage through technology.
 Keywords: Brazil; technology; computerized system;
 
