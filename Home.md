@@ -125,6 +125,8 @@ Epígrafe
 
 
 Resumo
+***
+
 Este trabalho apresenta o desenvolvimento de um sistema informatizado com o objetivo de mostrar informações sobre o Brasil. Reunindo em um sistema, conteúdos relacionados à história, cultura, culinária, esportes, danças típicas, festas populares, curiosidades, diversidade linguística e demais aspectos que representam a identidade nacional. O sistema foi desenvolvido com a finalidade de facilitar o a acesso ao conhecimento, promovendo a valorização do patrimônio histórico e cultural brasileiro por meio da tecnologia.
 Palavras-Chave:  Brasil; tecnologia; sistema informatizado;
 
