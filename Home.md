@@ -154,7 +154,7 @@ Palavras-Chave:  Brasil; tecnologia; sistema informatizado;
 
 
 
-## Abstract
+**Abstract**
 This paper presents the development of a computerized system designed to provide information about Brazil. The system brings together content related to the country´s history, culture, cuisine, sports, traditional dances, popular festivals, curiosities, linguistic diversity, and other aspects that represent the national identity. The system was developed to facilitate access to knowledge while promoting the appreciation of Brazil´s historical and cultural heritage through technology.
 Keywords: Brazil; technology; computerized system;
 
@@ -208,7 +208,9 @@ Lista de Figuras
 
 
 
-SUMÁRIO
+***
+
+**SUMÁRIO**
 1.Introdução......................................................................................................6
 2.Folclore........................................................................................................7
 3.Comidas Tipicas.................................................................................................10
@@ -221,17 +223,21 @@ SUMÁRIO
 10.Bibliografia...................................................................................................21
 
 
-Introdução
+***
+
+**Introdução**
       O Brasil é um país com grande diversidade cultural, histórica, geográfica e ambiental, reunindo características que despertam o interesse das pessoas. Diante da crescente utilização da tecnologia como ferramenta de acesso à informação, torna-se importante o desenvolvimento de sistemas que organizam e disponibilizam esses conteúdos de forma clara, acessível e confiável, contribuindo para a disseminação do conhecimento sobre o país.
       Neste contexto, este trabalho propõe o desenvolvimento de um sistema informatizado com o objetivo de apresentar informações relevantes sobre o Brasil, abrangendo aspectos como idioma, história, folclore, esportes, comidas, danças e festas populares. Além de facilitar o acesso aos conteúdos, o projeto busca aplicar alguns dos conhecimentos adquiridos durante o curso de desenvolvimento de sistemas.
 
 
 
+***
 
 
 
 
-O que é o folclore brasileiro?
+
+**O que é o folclore brasileiro?**
       O folclore brasileiro é um conjunto de lendas, mitos, costumes, crenças, festas populares, músicas, danças, provérbios e tradições transmitidas de geração em geração.
 Uma curiosidade
       A palavra “folclore” vem do inglês folk (povo) e lore (conhecimento), o que traz um sentido de “sabedoria popular”.
@@ -248,7 +254,9 @@ Africana
       Os povos trazidos forçadamente da África trouxeram uma visão de mundo em que os mortos convivem com os vivos, e espíritos habitam encruzilhadas e corpos d’água, e animais são mensageiros do sagrado. O Saci possuí raízes africanas, a carapuça vermelha, cachimbo e a travessura como forma de resistência. O Exu, o Capelobo, a Pisadeira e várias outras entidades africanas.
 
 
-Europeia
+***
+
+**Europeia**
       A influência europeia tem uma origem maior de Portugal, mas também possuí influências ibéricas, árabes, celtas e medievais. Os Portugueses trouxeram as bruxas, lobisomens, dragões, almas penadas e o diabo. Também trouxeram o catolicismo que originou a Mula sem cabeça.
 Principais Lendas Brasileiras
 Saci-Pererê
@@ -268,10 +276,11 @@ Mula sem Cabeça
 
 
 
+***
 
 
 
-Comidas Típicas
+**Comidas Típicas**
 Bobó de camarão (Bahia)
 Prato afro-baiano cremoso feito com camarão fresco, purê de aipim (mandioca) e leite de coco. Temperado com azeite de dendê, pimentão e coentro. A textura aveludada do aipim é o segredo da receita, chegando ao Brasil com os africanos escravizados.
 Brigadeiro (Rio de Janeiro)
@@ -282,8 +291,6 @@ Cocada (Bahia/Nordeste)
 Doce tradicional feito com coco ralado e açúcar, pode ser branca, queimada ou cremosa. Popular em festas juninas e feiras livres do Nordeste. Cada estado possuí uma variação, com leite, com ovos ou caramelizada.
 Coxinha (São Paulo)
 Salgado em formato de gota recheado com frango desfiado e cream cheese, empanado e frito. Um dos lanches mais populares do Brasil. Há boatos de que seus surgimentos no século XIX foi para aproveitar as sobras de frango da cozinha.
-
-
 
 Cuscuz (Nordeste)
 Feito de farinha de milho hidratada e cozida no vapor em forma de cuscuzeiro. No Nordeste é um café da manhã clássico, acompanhado de manteiga, queijo, ovos ou carne-sol.
