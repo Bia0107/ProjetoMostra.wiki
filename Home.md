@@ -17,6 +17,8 @@ SÃO PAULO
 
 
 
+***
+
 
 Ana Beatriz de Sousa Silva
 Davi Silva Okano
@@ -44,6 +46,8 @@ SÃO PAULO
 
 
 
+***
+
 DEDICATÓRIA
 
 
@@ -66,6 +70,8 @@ DEDICATÓRIA
 
 Dedico este trabalho a minha família que me apoiou a realizá-lo e aos meus colegas por me incentivarem.
 
+
+***
 
 
 
