@@ -48,7 +48,7 @@ SÃO PAULO
 
 ***
 
-DEDICATÓRIA
+**DEDICATÓRIA**
 
 
 
@@ -76,7 +76,7 @@ Dedico este trabalho a minha família que me apoiou a realizá-lo e aos meus col
 
 
 
-Agradecimentos
+**Agradecimentos**
 
 Agradeço à minha família pelo apoio e incentivo no decorrer do desenvolvimento deste trabalho.
 Agradeço também aos meus colegas de classe pelos debates e críticas sobre o desempenho do trabalho e apoio durante as etapas deste processo.
@@ -89,33 +89,7 @@ Agradeço a todos que colaboraram e apoiaram o desenvolvimento deste trabalho.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Epígrafe
-
-
-
-
-
-
-
-
-
-
+**Epígrafe**
 
 
 
@@ -134,7 +108,7 @@ Epígrafe
 
 
 
-Resumo
+**Resumo**
 
 Este trabalho apresenta o desenvolvimento de um sistema informatizado com o objetivo de mostrar informações sobre o Brasil. Reunindo em um sistema, conteúdos relacionados à história, cultura, culinária, esportes, danças típicas, festas populares, curiosidades, diversidade linguística e demais aspectos que representam a identidade nacional. O sistema foi desenvolvido com a finalidade de facilitar o a acesso ao conhecimento, promovendo a valorização do patrimônio histórico e cultural brasileiro por meio da tecnologia.
 Palavras-Chave:  Brasil; tecnologia; sistema informatizado;
@@ -163,53 +137,6 @@ Keywords: Brazil; technology; computerized system;
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-Lista de Figuras
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-
 **SUMÁRIO**
 1.Introdução......................................................................................................6
 2.Folclore........................................................................................................7
@@ -237,33 +164,45 @@ Lista de Figuras
 
 
 
-**O que é o folclore brasileiro?**
+### **O que é o folclore brasileiro?**
       O folclore brasileiro é um conjunto de lendas, mitos, costumes, crenças, festas populares, músicas, danças, provérbios e tradições transmitidas de geração em geração.
-Uma curiosidade
+
+### **Uma curiosidade**
+
       A palavra “folclore” vem do inglês folk (povo) e lore (conhecimento), o que traz um sentido de “sabedoria popular”.
-No Brasil, as histórias surgiram para:
+
+**No Brasil, as histórias surgiram para:**
+
 Explicar fenômenos da natureza.
 Ensinar comportamentos sociais
 Alertar crianças sobre perigos.
 Preservar tradições culturais.
 Reforçar respeito à floresta, rios e animais
-Principais Influências
-Indígena
+
+**### Principais Influências**
+
+**Indígena**
       É a mais antiga e a que mais moldou e formou o folclore brasileiro. Os povos tupi, guarani e outros tinham uma cosmologia que pregava que a floresta era habitada por seres espirituais protetores e perigosos como: o Curupira, o Boitatá, a Iara e o Anhangá como exemplos. A ideia é de que a natureza possuí guardiões e que qualquer ato insensato na floresta atrai punição sobrenatural.
-Africana
+
+**Africana**
       Os povos trazidos forçadamente da África trouxeram uma visão de mundo em que os mortos convivem com os vivos, e espíritos habitam encruzilhadas e corpos d’água, e animais são mensageiros do sagrado. O Saci possuí raízes africanas, a carapuça vermelha, cachimbo e a travessura como forma de resistência. O Exu, o Capelobo, a Pisadeira e várias outras entidades africanas.
+
+**Europeia**
+      A influência europeia tem uma origem maior de Portugal, mas também possuí influências ibéricas, árabes, celtas e medievais. Os Portugueses trouxeram as bruxas, lobisomens, dragões, almas penadas e o diabo. Também trouxeram o catolicismo que originou a Mula sem cabeça.
 
 
 ***
 
-**Europeia**
-      A influência europeia tem uma origem maior de Portugal, mas também possuí influências ibéricas, árabes, celtas e medievais. Os Portugueses trouxeram as bruxas, lobisomens, dragões, almas penadas e o diabo. Também trouxeram o catolicismo que originou a Mula sem cabeça.
-Principais Lendas Brasileiras
-Saci-Pererê
+
+**### Principais Lendas Brasileiras**
+
+**Saci-Pererê**
       Menino negro com apenas uma perna, que utiliza um gorro mágico vermelho e fuma cachimbo. Ele é considerado um símbolo da natureza. Suas aparições são caracterizadas pelo surgimento de um redemoinho. O Saci adora pregar peças amarrando o cabelo de pessoas que estão dormindo, assusta cavalos, esconde objetos e faz crianças se perderem na floresta.
-Curupira
+
+**Curupira**
       Possuí origem tupi com aparência de criança ou um pequeno homem de cabelos de fogo e pés virados para trás. Fazendo com que caçadores fiquem perdidos na mata. Intitulado o protetor dos animais e florestas, perseguem e pune os caçadores e aqueles que planejam algo de ruim com a floresta.
-Boitatá
+
+**Boitatá**
       Uma cobra imensa coberta de chamas que por onde passa, um rastro de fogo se forma. Seus olhos são duas brasas que tudo enxerga, e aquele que ousar olhar em seus olhos, cego ficará. Semelhante ao Curupira também é um guardião das florestas e animais, e pune aqueles que quiserem realizar maldades em seu território. Seu nome possuí origem do tupi mboi = (cobra) + tatá (fogo). “Cobra de Fogo” Uma das lendas mais antigas do Brasil.
 Iara
       Uma mulher de beleza sobrenatural, metade humana e metade peixe. Habita os rios e lagos da Amazônia. Possuí pele morena, olhos escuros, cabelos longos negros. Emite um canto irresistível que atraí homens, os levando para o fundo das águas. Seu nome vem do tupi Y = (água) + ara (senhora).
