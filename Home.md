@@ -97,10 +97,6 @@ Keywords: Brazil; technology; computerized system;
 
 ***
 
-
-
-**SUMÁRIO**
-
 # Sumário
 
 1. [Introdução](#introdução)
@@ -118,6 +114,7 @@ Keywords: Brazil; technology; computerized system;
 ***
 
 ## Introdução
+
       O Brasil é um país com grande diversidade cultural, histórica, geográfica e ambiental, reunindo características que despertam o interesse das pessoas. Diante da crescente utilização da tecnologia como ferramenta de acesso à informação, torna-se importante o desenvolvimento de sistemas que organizam e disponibilizam esses conteúdos de forma clara, acessível e confiável, contribuindo para a disseminação do conhecimento sobre o país.
       Neste contexto, este trabalho propõe o desenvolvimento de um sistema informatizado com o objetivo de apresentar informações relevantes sobre o Brasil, abrangendo aspectos como idioma, história, folclore, esportes, comidas, danças e festas populares. Além de facilitar o acesso aos conteúdos, o projeto busca aplicar alguns dos conhecimentos adquiridos durante o curso de desenvolvimento de sistemas.
 
@@ -130,6 +127,7 @@ Keywords: Brazil; technology; computerized system;
 
 
 ## O que é o folclore brasileiro?
+
       O folclore brasileiro é um conjunto de lendas, mitos, costumes, crenças, festas populares, músicas, danças, provérbios e tradições transmitidas de geração em geração.
 
 **Uma curiosidade**
