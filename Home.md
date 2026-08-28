@@ -121,21 +121,21 @@ Keywords: Brazil; technology; computerized system;
 
 # Sumário
 
-1. [Introdução]
-2. [Folclore]
-3. [Comidas Típicas]
-4. [História do Brasil]
-5. [Idioma, Dialetos e Gírias]
-6. [Esportes oficiais do Brasil]
-7. [Danças Típicas]
-8. [Festas Famosas]
-9. [Curiosidades sobre o Brasil]
-10. [Bibliogria]
+1. [Introdução](#introdução)
+2. [Folclore](#folclore)
+3. [Comidas Típicas](#comidas-típicas)
+4. [História Brasileira](#história-brasileira)
+5. [Línguas, Dialetos e Gírias](#línguas-dialetos-e-gírias-o-ontem-e-o-hoje)
+6. [O Esporte Oficial do País](#o-esporte-oficial-do-país)
+7. [Danças Típicas Brasileiras](#danças-típicas-brasileiras)
+8. [Festas Famosas](#festas-famosas)
+9. [Curiosidades sobre o Brasil](#curiosidades-sobre-o-brasil)
+10. [Bibliografia](#bibliografia)
 
 
 ***
 
-**Introdução**
+##Introdução
       O Brasil é um país com grande diversidade cultural, histórica, geográfica e ambiental, reunindo características que despertam o interesse das pessoas. Diante da crescente utilização da tecnologia como ferramenta de acesso à informação, torna-se importante o desenvolvimento de sistemas que organizam e disponibilizam esses conteúdos de forma clara, acessível e confiável, contribuindo para a disseminação do conhecimento sobre o país.
       Neste contexto, este trabalho propõe o desenvolvimento de um sistema informatizado com o objetivo de apresentar informações relevantes sobre o Brasil, abrangendo aspectos como idioma, história, folclore, esportes, comidas, danças e festas populares. Além de facilitar o acesso aos conteúdos, o projeto busca aplicar alguns dos conhecimentos adquiridos durante o curso de desenvolvimento de sistemas.
 
@@ -147,10 +147,10 @@ Keywords: Brazil; technology; computerized system;
 
 
 
-### **O que é o folclore brasileiro?**
+## O que é o folclore brasileiro?
       O folclore brasileiro é um conjunto de lendas, mitos, costumes, crenças, festas populares, músicas, danças, provérbios e tradições transmitidas de geração em geração.
 
-### **Uma curiosidade**
+## Uma curiosidade
 
       A palavra “folclore” vem do inglês folk (povo) e lore (conhecimento), o que traz um sentido de “sabedoria popular”.
 
@@ -162,7 +162,7 @@ Alertar crianças sobre perigos.
 Preservar tradições culturais.
 Reforçar respeito à floresta, rios e animais
 
-**### Principais Influências**
+## Principais Influências
 
 **Indígena**
       É a mais antiga e a que mais moldou e formou o folclore brasileiro. Os povos tupi, guarani e outros tinham uma cosmologia que pregava que a floresta era habitada por seres espirituais protetores e perigosos como: o Curupira, o Boitatá, a Iara e o Anhangá como exemplos. A ideia é de que a natureza possuí guardiões e que qualquer ato insensato na floresta atrai punição sobrenatural.
@@ -177,7 +177,7 @@ Reforçar respeito à floresta, rios e animais
 ***
 
 
-**### Principais Lendas Brasileiras**
+## Principais Lendas Brasileiras
 
 **Saci-Pererê**
       Menino negro com apenas uma perna, que utiliza um gorro mágico vermelho e fuma cachimbo. Ele é considerado um símbolo da natureza. Suas aparições são caracterizadas pelo surgimento de um redemoinho. O Saci adora pregar peças amarrando o cabelo de pessoas que estão dormindo, assusta cavalos, esconde objetos e faz crianças se perderem na floresta.
@@ -261,8 +261,7 @@ Uma combinação romântica de gastronomia brasileira: queijo minas com goiabada
 ***
 
 
-
-## **História Brasileira**
+## História Brasileira
 
 **Origem do Brasil**
       A história do Brasil não começa em 1500. Antes da chegada dos portugueses, o território era habitado por uma população estimada entre 2 e 5 milhões de indígenas, divididos em centenas de etnias, principalmente do tronco linguístico Tupi-Guarani no litoral, e Macro-Jê no interior.
@@ -276,7 +275,7 @@ Período Republicano: (1889 – Atualidade)
 
 
 
-**## Línguas, Dialetos e Gírias (O Ontem e o Hoje)**
+## Línguas, Dialetos e Gírias (O Ontem e o Hoje)
       O português falado no Brasil é um organismo vivo, moldado pela mistura do português europeu com línguas indígenas (principalmente o Tupi), línguas africanas (como o Quimbundo e o Iorubá) e as ondas de imigrantes europeus e asiáticos.
 Línguas Antigas e a “Língua Geral”
        Até meados do século XVIII, o português não era a língua mais falada no Brasil. Os jesuítas e colonos usavam a Língua Geral (Nheengatu), uma língua baseada no Tupi que unificava a comunicação no país. Ela só perdeu força quando o Marquês de Pombal a proibiu em 1758, tornando o português obrigatório.
@@ -294,15 +293,19 @@ Mó: São Paulo, Século XXI. Indica muito ou bastante.
 ***
 
 
-**## O Esporte Oficial do País**
+## O Esporte Oficial do País
       Embora o futebol seja a maior paixão nacional e o esporte mais praticado do país, ele não é o esporte oficial do Brasil por decreto de lei. O esporte que carrega oficialmente o título de Esporte Oficial e Criação Nacional é a Capoeira.
       Status Legal: A Lei nº 7.060 de 1982 e decretos posteriores institucionalizaram a Capoeira como a única modalidade esportiva genuinamente criada no Brasil. Além disso, ela é reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade.
       Nascida no século XVII como uma forma de resistência física e cultural dos africanos escravizados, a capoeira mistura arte marcial, esporte, cultura popular e música.
-Curiosidades sobre o Esporte Nacional
+
+**Curiosidades sobre o Esporte Nacional**
 Você sabia que a capoeira já foi considerada crime?
+
       Logo após a Proclamação da República, em 1890, o governo brasileiro incluiu a capoeira no **Código Penal**. Quem fosse pego praticando os movimentos da capoeira ou rodas nas ruas podia pegar de **2 a 6 meses de prisão** (e o dobro do tempo se fosse considerado o chefe da roda).
       A elite da época via a prática como uma ameaça à ordem pública, já que ela era muito usada como autodefesa e estava diretamente ligada à cultura dos negros recém-libertos após a abolição da escravidão.
+
 O papel do Mestre Bimba na virada de chave:
+
       A capoeira passou mais de 40 anos na ilegalidade, sendo praticada estritamente às escondidas, até que um homem mudou o rumo dessa história: Mestre Bimba (Manuel dos Reis Machado).
       Na década de 1920, Mestre Bimba desenvolveu a Capoeira Regional, um estilo mais rápido, com foco na disciplina, na técnica e com regras claras de respeito mútuo. Ele tirou a capoeira da marginalidade ao criar a primeira academia fechada da modalidade, exigindo inclusive que seus alunos estivessem trabalhando ou estudando para poderem treinar. 
 O grande momento da virada aconteceu em 1932:
@@ -310,65 +313,65 @@ O grande momento da virada aconteceu em 1932:
       Pouco tempo depois, o governo retirou formalmente a capoeira do Código Penal, abrindo caminho para que ela se tornasse o esporte oficial e o patrimônio respeitado que é hoje.
 
 
+***
 
 
+##Danças típicas brasileiras
 
+**Samba:** surgiu no início do século XX no Rio de Janeiro, tem raízes africanas que vieram através de escravos, principalmente na Bahia (candomblé e batuques). Existem várias variações: samba de gafieira, samba-enredo (utilizado nos desfiles das escolas), samba-canção e pagode. É praticado em par ou solo, com movimentos de quadril e passos rápidos dos pés. Considerado um Patrimônio Cultural Imaterial do Brasil e um grande símbolo de identidade nacional no exterior.
 
-Danças típicas brasileiras
-Samba: surgiu no início do século XX no Rio de Janeiro, tem raízes africanas que vieram através de escravos, principalmente na Bahia (candomblé e batuques). Existem várias variações: samba de gafieira, samba-enredo (utilizado nos desfiles das escolas), samba-canção e pagode. É praticado em par ou solo, com movimentos de quadril e passos rápidos dos pés. Considerado um Patrimônio Cultural Imaterial do Brasil e um grande símbolo de identidade nacional no exterior.
-Frevo: surgiu em Recife, Pernambuco, no final do século XIX, misturando marchas militares, maxixe e capoeira. A origem do nome vem de “ferver” (fervo), referindo-se à energia elétrica da dança. Os dançarinos usam uma pequena sombrinha colorida como acessório de equilíbrio e expressão, e os movimentos incluem saltos, quedas rápidas e contorções corporais. Reconhecido pela UNESCO como um Patrimônio Cultural Imaterial da Humanidade em 2012.
-Forró: a origem de seu nome é controversa, pois há duas teorias. Uma diz vir de “for all” (festa aberta a todos), mas linguistas apontam origem em termos africanos como “forrobodó”. É praticado em par, bem próximo, com passos laterais marcados. O Forró tradicional (também chamado de “pé de serra) utiliza sanfona, zabumba e triângulo.
-Xaxado: possuí origem de guerra, que surgiu no sertão de Pernambuco e Alagoas, ligado aos grupos de cangaceiros liderados por Lampião. Os dançarinos, pela tradição homens, se movem em fila ou roda, arrastando os pés no chão (origem do nome vem do som “xaxa” produzido) e às vezes portam facões ou rifles como simbologia da vida de luta no sertão.
-Balão: desenvolvido e popularizado por Luiz Gonzaga nas décadas de 1940-1950, é um gênero musical e dança, tornando-se um símbolo da cultura nordestina em todo o Brasil, especialmente com sanfona, zabumba e triângulo, os mesmos instrumentos do forró, com o qual o baião tem forte parentesco.
+**Frevo: **surgiu em Recife, Pernambuco, no final do século XIX, misturando marchas militares, maxixe e capoeira. A origem do nome vem de “ferver” (fervo), referindo-se à energia elétrica da dança. Os dançarinos usam uma pequena sombrinha colorida como acessório de equilíbrio e expressão, e os movimentos incluem saltos, quedas rápidas e contorções corporais. Reconhecido pela UNESCO como um Patrimônio Cultural Imaterial da Humanidade em 2012.
+
+**Forró:** a origem de seu nome é controversa, pois há duas teorias. Uma diz vir de “for all” (festa aberta a todos), mas linguistas apontam origem em termos africanos como “forrobodó”. É praticado em par, bem próximo, com passos laterais marcados. O Forró tradicional (também chamado de “pé de serra) utiliza sanfona, zabumba e triângulo.
+
+**Xaxado:** possuí origem de guerra, que surgiu no sertão de Pernambuco e Alagoas, ligado aos grupos de cangaceiros liderados por Lampião. Os dançarinos, pela tradição homens, se movem em fila ou roda, arrastando os pés no chão (origem do nome vem do som “xaxa” produzido) e às vezes portam facões ou rifles como simbologia da vida de luta no sertão.
+
+**Balão:** desenvolvido e popularizado por Luiz Gonzaga nas décadas de 1940-1950, é um gênero musical e dança, tornando-se um símbolo da cultura nordestina em todo o Brasil, especialmente com sanfona, zabumba e triângulo, os mesmos instrumentos do forró, com o qual o baião tem forte parentesco.
 Maracatu: uma manifestação afro-brasileira de Pernambuco com duas vertentes principais: o Maracatu Nação (ou de baque virado), com cortejo real (rei, rainha, dama do aço) e possuí ligação com o candomblé; e o Maracatu Rural (baque solto), mais ligado à cultura de cana-de-açúcar. 
-Samba de Roda: possuí tradição baiana do Recôncavo, uma das raízes mais antigas do samba urbano carioca. Feita em roda, com percussão, canto e passos de dança individuais no centro do círculo, acompanhada de pandeiro, viola machete e atabaque. Reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade em 2005.
+
+**Samba de Roda: **possuí tradição baiana do Recôncavo, uma das raízes mais antigas do samba urbano carioca. Feita em roda, com percussão, canto e passos de dança individuais no centro do círculo, acompanhada de pandeiro, viola machete e atabaque. Reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade em 2005.
 
 
+***
 
 
+## Festas Famosas
+**Carnaval: **a maior festa do país, celebrada 40 dias antes da Páscoa. No Rio de Janeiro, destaca-se o desfile das escolas de samba no Sambódromo, com enredos, carros alegóricos e milhares de integrantes. Em cidades como Salvador e Recife/Olinda, há os trios elétricos e blocos de rua (como Ivete Sangalo e os afoxés/blocos afro).
 
-
-
-
-
-Festas Famosas
-Carnaval: a maior festa do país, celebrada 40 dias antes da Páscoa. No Rio de Janeiro, destaca-se o desfile das escolas de samba no Sambódromo, com enredos, carros alegóricos e milhares de integrantes. Em cidades como Salvador e Recife/Olinda, há os trios elétricos e blocos de rua (como Ivete Sangalo e os afoxés/blocos afro).
-Festa Junina: celebra os santos católicos Santo Antônio, São João e São Pedro em junho. Tendo grande influência rural e nordestina, com quadrilhas (danças que simulam um casamento caipira), fogueiras, comidas à base de milho (pamonha, canjica, milho cozido) e decoração com bandeirinhas coloridas.
+**Festa Junina:** celebra os santos católicos Santo Antônio, São João e São Pedro em junho. Tendo grande influência rural e nordestina, com quadrilhas (danças que simulam um casamento caipira), fogueiras, comidas à base de milho (pamonha, canjica, milho cozido) e decoração com bandeirinhas coloridas.
 Festival Folclórico de Parintins: realizado na ilha de Parintins, no Amazonas, todo final de junho. Consistindo na disputa entre dois bois-bumbás, Garantido (vermelho) e caprichoso (azul), que competem no Bumbódromo com apresentações que misturam música, dança, teatro e lendas amazônicas, muito semelhante ao “carnaval” só que no Norte do Brasil.
-Lavagem do Bonfim: acontece na segunda quinta-feira depois do Dia de Reis, em Salvador. Baianas vestidas com trajes tradicionais lavam as escadarias da Igreja do Senhor do Bonfim com água perfumada, em um sincretismo entre catolicismo e candomblé (santo associado a Oxalá).
-Festa de Iemanjá: celebrada em 2 de fevereiro, principalmente nas praias de Salvador (Rio Vermelho). Devotos oferecem presentes à divindade das águas do candomblé, como perfumes, flores e espelhos, geralmente arremessados ao mar em barquinhos, pedindo proteção e fartura para o ano.
+
+**Lavagem do Bonfim:** acontece na segunda quinta-feira depois do Dia de Reis, em Salvador. Baianas vestidas com trajes tradicionais lavam as escadarias da Igreja do Senhor do Bonfim com água perfumada, em um sincretismo entre catolicismo e candomblé (santo associado a Oxalá).
+
+**Festa de Iemanjá:** celebrada em 2 de fevereiro, principalmente nas praias de Salvador (Rio Vermelho). Devotos oferecem presentes à divindade das águas do candomblé, como perfumes, flores e espelhos, geralmente arremessados ao mar em barquinhos, pedindo proteção e fartura para o ano.
+
+
+***
+
+
+## Curiosidades sobre o Brasil
+* Maior país da América do Sul, possuindo cerca de 8,5 milhões de km 2 de território.
+* Abriga a maior floresta tropical do planeta, a Floresta Amazônica.
+*Mais de 200 milhões de habitantes, sendo um dos países mais populosos do mundo.
+*Idioma oficial sendo Português
+*Possuí a maior comunidade japonesa fora do Japão, concentrada em São Paulo.
+*Possuí cinco títulos de copa do mundo.
+*Tem quatro fusos horários
+*Décimo quinto litoral mais extenso do mundo
+*Não existem montanhas no Brasil
+*Existem seis biomas no Brasil
+*É o país com mais biodiversidade no Mundo, possuindo 20% da biodiversidade do planeta.
+*Abriga o rio mais extenso do planeta, o rio Amazonas.
+*Existem mais de 200 povos indígenas no Brasil.
+*Existem mais de 5 mil municípios no Brasil.
+*Possuí uma entre as dez cidades mais populosas do mundo, São Paulo com quase doze milhões de habitantes.
+
+
+***
 
 
 
-
-
-
-Curiosidades sobre o Brasil
-Maior país da América do Sul, possuindo cerca de 8,5 milhões de km 2 de território.
-Abriga a maior floresta tropical do planeta, a Floresta Amazônica.
-Mais de 200 milhões de habitantes, sendo um dos países mais populosos do mundo.
-Idioma oficial sendo Português
-Possuí a maior comunidade japonesa fora do Japão, concentrada em São Paulo.
-Possuí cinco títulos de copa do mundo.
-Tem quatro fusos horários
-Décimo quinto litoral mais extenso do mundo
-Não existem montanhas no Brasil
-Existem seis biomas no Brasil
-É o país com mais biodiversidade no Mundo, possuindo 20% da biodiversidade do planeta.
-Abriga o rio mais extenso do planeta, o rio Amazonas.
-Existem mais de 200 povos indígenas no Brasil.
-Existem mais de 5 mil municípios no Brasil.
-Possuí uma entre as dez cidades mais populosas do mundo, São Paulo com quase doze milhões de habitantes.
-
-
-
-
-
-
-
-
-
-Bibliografia
+## Bibliografia
 Fernandes Márcia. Toda Matéria. 13 festas populares que fazem parte do folclore brasileiro. Disponível em: https://www.todamateria.com.br/festas-populares/. Acesso em 6 jul. 2026.
 França Amanda. Escola Educação. 28 Comidas típicas brasileiras – As receitas mais tradicionais do Brasil. Disponível em: https://escolaeducacao.com.br/comidas-tipicas-brasileiras-as-receitas-mais-tradicionais-do-brasil/. Acesso em 7 jul. 2026.
 Pires Lara. Escola Educação. Principais danças da cultura brasileira. Disponível em: https://escolaeducacao.com.br/dancas-brasileiras/. Acesso em 7 jul. 2026.
