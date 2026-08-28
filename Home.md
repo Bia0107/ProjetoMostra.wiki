@@ -51,23 +51,6 @@ SÃO PAULO
 **DEDICATÓRIA**
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Dedico este trabalho a minha família que me apoiou a realizá-lo e aos meus colegas por me incentivarem.
 
 
@@ -118,7 +101,6 @@ Keywords: Brazil; technology; computerized system;
 
 **SUMÁRIO**
 
-
 # Sumário
 
 1. [Introdução](#introdução)
@@ -135,7 +117,7 @@ Keywords: Brazil; technology; computerized system;
 
 ***
 
-##Introdução
+## Introdução
       O Brasil é um país com grande diversidade cultural, histórica, geográfica e ambiental, reunindo características que despertam o interesse das pessoas. Diante da crescente utilização da tecnologia como ferramenta de acesso à informação, torna-se importante o desenvolvimento de sistemas que organizam e disponibilizam esses conteúdos de forma clara, acessível e confiável, contribuindo para a disseminação do conhecimento sobre o país.
       Neste contexto, este trabalho propõe o desenvolvimento de um sistema informatizado com o objetivo de apresentar informações relevantes sobre o Brasil, abrangendo aspectos como idioma, história, folclore, esportes, comidas, danças e festas populares. Além de facilitar o acesso aos conteúdos, o projeto busca aplicar alguns dos conhecimentos adquiridos durante o curso de desenvolvimento de sistemas.
 
@@ -150,9 +132,9 @@ Keywords: Brazil; technology; computerized system;
 ## O que é o folclore brasileiro?
       O folclore brasileiro é um conjunto de lendas, mitos, costumes, crenças, festas populares, músicas, danças, provérbios e tradições transmitidas de geração em geração.
 
-## Uma curiosidade
+**Uma curiosidade**
 
-      A palavra “folclore” vem do inglês folk (povo) e lore (conhecimento), o que traz um sentido de “sabedoria popular”.
+A palavra “folclore” vem do inglês folk (povo) e lore (conhecimento), o que traz um sentido de “sabedoria popular”.
 
 **No Brasil, as histórias surgiram para:**
 
@@ -203,10 +185,7 @@ Reforçar respeito à floresta, rios e animais
 
 
 ***
-
-
-
-**Comidas Típicas**
+## Comidas Típicas
 
 **Bobó de camarão (Bahia)**
 Prato afro-baiano cremoso feito com camarão fresco, purê de aipim (mandioca) e leite de coco. Temperado com azeite de dendê, pimentão e coentro. A textura aveludada do aipim é o segredo da receita, chegando ao Brasil com os africanos escravizados.
@@ -316,7 +295,7 @@ O grande momento da virada aconteceu em 1932:
 ***
 
 
-##Danças típicas brasileiras
+## Danças típicas brasileiras
 
 **Samba:** surgiu no início do século XX no Rio de Janeiro, tem raízes africanas que vieram através de escravos, principalmente na Bahia (candomblé e batuques). Existem várias variações: samba de gafieira, samba-enredo (utilizado nos desfiles das escolas), samba-canção e pagode. É praticado em par ou solo, com movimentos de quadril e passos rápidos dos pés. Considerado um Patrimônio Cultural Imaterial do Brasil e um grande símbolo de identidade nacional no exterior.
 
