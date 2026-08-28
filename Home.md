@@ -1,7 +1,7 @@
-CENTRO ESTADUAL DE EDUCAÇÃO TECNOLÓGICA 
-PAULA SOUZA
-ETEC PROF. BASILIDES DE GODOY 
-3°A MTEC Desenvolvimento de Sistemas
+**CENTRO ESTADUAL DE EDUCAÇÃO TECNOLÓGICA **
+**PAULA SOUZA**
+**ETEC PROF. BASILIDES DE GODOY **
+**3°A MTEC Desenvolvimento de Sistemas**
 
 Ana Beatriz de Sousa Silva  
 
@@ -14,11 +14,11 @@ Rafael Augusto Barbosa
 Tiago de Brito Valente  
 
 
-Mostra Cultura: Sistema Informativo sobre o Brasil
+**Mostra Cultura: Sistema Informativo sobre o Brasil**
 
 
-SÃO PAULO
-2026
+**SÃO PAULO**
+**2026**
 
 
 
