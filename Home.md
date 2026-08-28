@@ -3,11 +3,16 @@ PAULA SOUZA
 ETEC PROF. BASILIDES DE GODOY 
 3°A MTEC Desenvolvimento de Sistemas
 
-Ana Beatriz de Sousa Silva
-Davi Silva Okano
-Lucas Dainez Lauand 
-Rafael Augusto Barbosa
-Tiago de Brito Valente
+Ana Beatriz de Sousa Silva  
+
+Davi Silva Okano  
+
+Lucas Dainez Lauand  
+
+Rafael Augusto Barbosa  
+
+Tiago de Brito Valente  
+
 
 Mostra Cultura: Sistema Informativo sobre o Brasil
 
@@ -20,12 +25,15 @@ SÃO PAULO
 ***
 
 
-Ana Beatriz de Sousa Silva
-Davi Silva Okano
-Lucas Dainez Lauand 
-Rafael Augusto Barbosa
-Tiago de Brito Valente
+Ana Beatriz de Sousa Silva  
 
+Davi Silva Okano  
+
+Lucas Dainez Lauand  
+
+Rafael Augusto Barbosa  
+
+Tiago de Brito Valente  
 
 
 
