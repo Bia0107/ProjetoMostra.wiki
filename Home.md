@@ -74,8 +74,6 @@ Dedico este trabalho a minha família que me apoiou a realizá-lo e aos meus col
 ***
 
 
-
-
 **Agradecimentos**
 
 Agradeço à minha família pelo apoio e incentivo no decorrer do desenvolvimento deste trabalho.
@@ -86,17 +84,7 @@ Agradeço a todos que colaboraram e apoiaram o desenvolvimento deste trabalho.
 ***
 
 
-
-
-
 **Epígrafe**
-
-
-
-
-
-
-
 
 
 
@@ -131,16 +119,18 @@ Keywords: Brazil; technology; computerized system;
 **SUMÁRIO**
 
 
-1.Introdução......................................................................................................6
-2.Folclore........................................................................................................7
-3.Comidas Tipicas.................................................................................................10
-4.História do Brasil..............................................................................................13
-5.Idioma, Dialetos e Gírias.......................................................................................14
-6.Esportes Oficiais do Brasil.....................................................................................15
-7.Danças Típicas..................................................................................................17
-8.Festas Famosas..................................................................................................19
-9.Curiosidades sobre o Brasil.....................................................................................20
-10.Bibliografia...................................................................................................21
+# Sumário
+
+1. [Introdução]
+2. [Folclore]
+3. [Comidas Típicas]
+4. [História do Brasil]
+5. [Idioma, Dialetos e Gírias]
+6. [Esportes oficiais do Brasil]
+7. [Danças Típicas]
+8. [Festas Famosas]
+9. [Curiosidades sobre o Brasil]
+10. [Bibliogria]
 
 
 ***
