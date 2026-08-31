@@ -1,7 +1,7 @@
-**CENTRO ESTADUAL DE EDUCAÇÃO TECNOLÓGICA **
-**PAULA SOUZA**
-**ETEC PROF. BASILIDES DE GODOY **
-**3°A MTEC Desenvolvimento de Sistemas**
+**CENTRO ESTADUAL DE EDUCAÇÃO TECNOLÓGICA 
+PAULA SOUZA
+ETEC PROF. BASILIDES DE GODOY
+3°A MTEC Desenvolvimento de Sistemas**
 
 Ana Beatriz de Sousa Silva  
 
