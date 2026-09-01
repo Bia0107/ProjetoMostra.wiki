@@ -320,7 +320,8 @@ Maracatu: uma manifestação afro-brasileira de Pernambuco com duas vertentes pr
 ***
 
 
-## Festas Famosas
+## Festas Famosas  
+
 **Carnaval: **a maior festa do país, celebrada 40 dias antes da Páscoa. No Rio de Janeiro, destaca-se o desfile das escolas de samba no Sambódromo, com enredos, carros alegóricos e milhares de integrantes. Em cidades como Salvador e Recife/Olinda, há os trios elétricos e blocos de rua (como Ivete Sangalo e os afoxés/blocos afro).
 
 **Festa Junina:** celebra os santos católicos Santo Antônio, São João e São Pedro em junho. Tendo grande influência rural e nordestina, com quadrilhas (danças que simulam um casamento caipira), fogueiras, comidas à base de milho (pamonha, canjica, milho cozido) e decoração com bandeirinhas coloridas.
@@ -357,12 +358,17 @@ Festival Folclórico de Parintins: realizado na ilha de Parintins, no Amazonas, 
 
 
 ## Bibliografia
-Fernandes Márcia. Toda Matéria. 13 festas populares que fazem parte do folclore brasileiro. Disponível em: https://www.todamateria.com.br/festas-populares/. Acesso em 6 jul. 2026.
+Fernandes Márcia. Toda Matéria. 13 festas populares que fazem parte do folclore brasileiro. Disponível em: https://www.todamateria.com.br/festas-populares/. Acesso em 6 jul. 2026.  
+
 França Amanda. Escola Educação. 28 Comidas típicas brasileiras – As receitas mais tradicionais do Brasil. Disponível em: https://escolaeducacao.com.br/comidas-tipicas-brasileiras-as-receitas-mais-tradicionais-do-brasil/. Acesso em 7 jul. 2026.
-Pires Lara. Escola Educação. Principais danças da cultura brasileira. Disponível em: https://escolaeducacao.com.br/dancas-brasileiras/. Acesso em 7 jul. 2026.
+Pires Lara. Escola Educação. Principais danças da cultura brasileira. Disponível em: https://escolaeducacao.com.br/dancas-brasileiras/. Acesso em 7 jul. 2026.  
+
 Guitarrara Paloma. Brasil Escola. Curiosidades sobre o Brasil. Disponível em: https://brasilescola.uol.com.br/brasil2. Acesso em 7 jul. 2026
 Souza Thiago. Toda Matéria. A História do Brasil: períodos e principais eventos. Disponível em: https://www.todamateria.com.br/a-historia-do-brasil/. Acesso em 7 jul. 2026.
-Diana Daniela. Toda Matéria. Folclore brasileiro: lendas e suas manifestações. Disponível em: https://www.todamateria.com.br/folclore-brasileiro/. Acesso em 8 jul. 2026.
-Fernandes Márcia. Toda Matéria. Gírias de cada região do Brasil (dicionário regionalista). Disponível em: https://www.todamateria.com.br/girias-de-cada-regiao-do-brasil-dicionario-regionalista/. Acesso em 8 jul. 2026.
-Lingualize. Qual é o idioma oficial do Brasil? (e a surpreendente diversidade linguísticas que poucos conhecem). Disponível em: https://lingualize.com.br/textos/a-lingua-oficial-do-brasil-e-a-diversidade-linguistica-mundial. Acesso em 8 jul.2026.
+Diana Daniela. Toda Matéria. Folclore brasileiro: lendas e suas manifestações. Disponível em: https://www.todamateria.com.br/folclore-brasileiro/. Acesso em 8 jul. 2026.  
+
+Fernandes Márcia. Toda Matéria. Gírias de cada região do Brasil (dicionário regionalista). Disponível em: https://www.todamateria.com.br/girias-de-cada-regiao-do-brasil-dicionario-regionalista/. Acesso em 8 jul. 2026.  
+
+Lingualize. Qual é o idioma oficial do Brasil? (e a surpreendente diversidade linguísticas que poucos conhecem). Disponível em: https://lingualize.com.br/textos/a-lingua-oficial-do-brasil-e-a-diversidade-linguistica-mundial. Acesso em 8 jul.2026.  
+
 Pires Lara. Escola Educação. 15 Esportes mais praticados no Brasil. Disponível em: https://escolaeducacao.com.br/esportes-mais-praticados-no-brasil/. Acesso em: 9 jul. 2026.
