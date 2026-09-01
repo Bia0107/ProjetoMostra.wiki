@@ -185,7 +185,7 @@ Reforçar respeito à floresta, rios e animais
 **Cuca**
       Uma bruxa velha com cabeça de jacaré e corpo enrugado. Assombra as crianças más, as sequestrando para onde nunca mais serão vistas. Muito popularizada pelo Monteiro Lobato no Sítio do Picapau Amarelo. A Cuca tem origem na tradição ibérica, um dragão ou monstro com a função de assustar crianças desobedientes.
 
-**Mula sem Cabeça **
+**Mula sem Cabeça**
       Mulher transformada em mula por ter se relacionado com um padre. Sua transformação ocorre na noite de quinta para sexta, a desgraçada perde a cabeça e no lugar, brotam chamas que soltam faíscas pelo caminho. A criatura corre sem destino pelos campos, soltando relinchos assustadores. Não possuí uma natureza violenta, mas qualquer um que entrar em seu caminho pode sofrer algum tipo de violência ou enlouquecer.
 
 
@@ -303,18 +303,18 @@ O grande momento da virada aconteceu em 1932:
 
 ## Danças típicas brasileiras
 
-** Samba: ** surgiu no início do século XX no Rio de Janeiro, tem raízes africanas que vieram através de escravos, principalmente na Bahia (candomblé e batuques). Existem várias variações: samba de gafieira, samba-enredo (utilizado nos desfiles das escolas), samba-canção e pagode. É praticado em par ou solo, com movimentos de quadril e passos rápidos dos pés. Considerado um Patrimônio Cultural Imaterial do Brasil e um grande símbolo de identidade nacional no exterior.
+**Samba:** surgiu no início do século XX no Rio de Janeiro, tem raízes africanas que vieram através de escravos, principalmente na Bahia (candomblé e batuques). Existem várias variações: samba de gafieira, samba-enredo (utilizado nos desfiles das escolas), samba-canção e pagode. É praticado em par ou solo, com movimentos de quadril e passos rápidos dos pés. Considerado um Patrimônio Cultural Imaterial do Brasil e um grande símbolo de identidade nacional no exterior.
 
-**Frevo: **surgiu em Recife, Pernambuco, no final do século XIX, misturando marchas militares, maxixe e capoeira. A origem do nome vem de “ferver” (fervo), referindo-se à energia elétrica da dança. Os dançarinos usam uma pequena sombrinha colorida como acessório de equilíbrio e expressão, e os movimentos incluem saltos, quedas rápidas e contorções corporais. Reconhecido pela UNESCO como um Patrimônio Cultural Imaterial da Humanidade em 2012.
+**Frevo:** surgiu em Recife, Pernambuco, no final do século XIX, misturando marchas militares, maxixe e capoeira. A origem do nome vem de “ferver” (fervo), referindo-se à energia elétrica da dança. Os dançarinos usam uma pequena sombrinha colorida como acessório de equilíbrio e expressão, e os movimentos incluem saltos, quedas rápidas e contorções corporais. Reconhecido pela UNESCO como um Patrimônio Cultural Imaterial da Humanidade em 2012.
 
-** Forró: ** a origem de seu nome é controversa, pois há duas teorias. Uma diz vir de “for all” (festa aberta a todos), mas linguistas apontam origem em termos africanos como “forrobodó”. É praticado em par, bem próximo, com passos laterais marcados. O Forró tradicional (também chamado de “pé de serra) utiliza sanfona, zabumba e triângulo.
+**Forró:** a origem de seu nome é controversa, pois há duas teorias. Uma diz vir de “for all” (festa aberta a todos), mas linguistas apontam origem em termos africanos como “forrobodó”. É praticado em par, bem próximo, com passos laterais marcados. O Forró tradicional (também chamado de “pé de serra) utiliza sanfona, zabumba e triângulo.
 
-** Xaxado: ** possuí origem de guerra, que surgiu no sertão de Pernambuco e Alagoas, ligado aos grupos de cangaceiros liderados por Lampião. Os dançarinos, pela tradição homens, se movem em fila ou roda, arrastando os pés no chão (origem do nome vem do som “xaxa” produzido) e às vezes portam facões ou rifles como simbologia da vida de luta no sertão.
+**Xaxado:** possuí origem de guerra, que surgiu no sertão de Pernambuco e Alagoas, ligado aos grupos de cangaceiros liderados por Lampião. Os dançarinos, pela tradição homens, se movem em fila ou roda, arrastando os pés no chão (origem do nome vem do som “xaxa” produzido) e às vezes portam facões ou rifles como simbologia da vida de luta no sertão.
 
-** Balão: ** desenvolvido e popularizado por Luiz Gonzaga nas décadas de 1940-1950, é um gênero musical e dança, tornando-se um símbolo da cultura nordestina em todo o Brasil, especialmente com sanfona, zabumba e triângulo, os mesmos instrumentos do forró, com o qual o baião tem forte parentesco.
+**Balão:** desenvolvido e popularizado por Luiz Gonzaga nas décadas de 1940-1950, é um gênero musical e dança, tornando-se um símbolo da cultura nordestina em todo o Brasil, especialmente com sanfona, zabumba e triângulo, os mesmos instrumentos do forró, com o qual o baião tem forte parentesco.
 Maracatu: uma manifestação afro-brasileira de Pernambuco com duas vertentes principais: o Maracatu Nação (ou de baque virado), com cortejo real (rei, rainha, dama do aço) e possuí ligação com o candomblé; e o Maracatu Rural (baque solto), mais ligado à cultura de cana-de-açúcar. 
 
-** Samba de Roda: **possuí tradição baiana do Recôncavo, uma das raízes mais antigas do samba urbano carioca. Feita em roda, com percussão, canto e passos de dança individuais no centro do círculo, acompanhada de pandeiro, viola machete e atabaque. Reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade em 2005.
+**Samba de Roda:** possuí tradição baiana do Recôncavo, uma das raízes mais antigas do samba urbano carioca. Feita em roda, com percussão, canto e passos de dança individuais no centro do círculo, acompanhada de pandeiro, viola machete e atabaque. Reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade em 2005.
 
 
 ***
@@ -322,7 +322,7 @@ Maracatu: uma manifestação afro-brasileira de Pernambuco com duas vertentes pr
 
 ## Festas Famosas  
 
-**Carnaval: **a maior festa do país, celebrada 40 dias antes da Páscoa. No Rio de Janeiro, destaca-se o desfile das escolas de samba no Sambódromo, com enredos, carros alegóricos e milhares de integrantes. Em cidades como Salvador e Recife/Olinda, há os trios elétricos e blocos de rua (como Ivete Sangalo e os afoxés/blocos afro).
+**Carnaval:** a maior festa do país, celebrada 40 dias antes da Páscoa. No Rio de Janeiro, destaca-se o desfile das escolas de samba no Sambódromo, com enredos, carros alegóricos e milhares de integrantes. Em cidades como Salvador e Recife/Olinda, há os trios elétricos e blocos de rua (como Ivete Sangalo e os afoxés/blocos afro).
 
 **Festa Junina:** celebra os santos católicos Santo Antônio, São João e São Pedro em junho. Tendo grande influência rural e nordestina, com quadrilhas (danças que simulam um casamento caipira), fogueiras, comidas à base de milho (pamonha, canjica, milho cozido) e decoração com bandeirinhas coloridas.
 Festival Folclórico de Parintins: realizado na ilha de Parintins, no Amazonas, todo final de junho. Consistindo na disputa entre dois bois-bumbás, Garantido (vermelho) e caprichoso (azul), que competem no Bumbódromo com apresentações que misturam música, dança, teatro e lendas amazônicas, muito semelhante ao “carnaval” só que no Norte do Brasil.
