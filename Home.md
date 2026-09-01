@@ -37,17 +37,17 @@ Tiago de Brito Valente
 
 
 
-**Mostra Cultura: Sistema Informativo sobre o Brasil
+**Mostra Cultura: Sistema Informativo sobre o Brasil**
 
 
 
-Trabalho solicitado pela Etec Prof. Basilides de Godoy na 3°série como requisito parcial para aprovação no componente curricular Programação Web III
-Prof. Orientador: Nilson José Alcides
+**Trabalho solicitado pela Etec Prof. Basilides de Godoy na 3°série como requisito parcial para aprovação no componente curricular Programação Web III**
+**Prof. Orientador: Nilson José Alcides**
 
 
 
-SÃO PAULO
-2026**
+**SÃO PAULO**
+**2026**
 
 
 
