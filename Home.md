@@ -169,32 +169,25 @@ Reforçar respeito à floresta, rios e animais
 
 ## Principais Lendas Brasileiras
 
-**Saci-Pererê**  
-
+**Saci-Pererê**
       Menino negro com apenas uma perna, que utiliza um gorro mágico vermelho e fuma cachimbo. Ele é considerado um símbolo da natureza. Suas aparições são caracterizadas pelo surgimento de um redemoinho. O Saci adora pregar peças amarrando o cabelo de pessoas que estão dormindo, assusta cavalos, esconde objetos e faz crianças se perderem na floresta.
 
-**Curupira**  
-
+**Curupira**
       Possuí origem tupi com aparência de criança ou um pequeno homem de cabelos de fogo e pés virados para trás. Fazendo com que caçadores fiquem perdidos na mata. Intitulado o protetor dos animais e florestas, perseguem e pune os caçadores e aqueles que planejam algo de ruim com a floresta.
 
-**Boitatá**  
-
+**Boitatá**
       Uma cobra imensa coberta de chamas que por onde passa, um rastro de fogo se forma. Seus olhos são duas brasas que tudo enxerga, e aquele que ousar olhar em seus olhos, cego ficará. Semelhante ao Curupira também é um guardião das florestas e animais, e pune aqueles que quiserem realizar maldades em seu território. Seu nome possuí origem do tupi mboi = (cobra) + tatá (fogo). “Cobra de Fogo” Uma das lendas mais antigas do Brasil.
 
-**Iara**  
-
+**Iara**
       Uma mulher de beleza sobrenatural, metade humana e metade peixe. Habita os rios e lagos da Amazônia. Possuí pele morena, olhos escuros, cabelos longos negros. Emite um canto irresistível que atraí homens, os levando para o fundo das águas. Seu nome vem do tupi Y = (água) + ara (senhora).
 
-**Lobisomem**  
-
+**Lobisomem**
       Homem amaldiçoado que se transforma em uma criatura metade lobo e metade humana nas noites de lua cheia. A lenda diz que o sétimo filho homem de uma família será amaldiçoado.
 
-**Cuca**  
-
+**Cuca**
       Uma bruxa velha com cabeça de jacaré e corpo enrugado. Assombra as crianças más, as sequestrando para onde nunca mais serão vistas. Muito popularizada pelo Monteiro Lobato no Sítio do Picapau Amarelo. A Cuca tem origem na tradição ibérica, um dragão ou monstro com a função de assustar crianças desobedientes.
 
-**Mula sem Cabeça**  
-
+**Mula sem Cabeça** 
       Mulher transformada em mula por ter se relacionado com um padre. Sua transformação ocorre na noite de quinta para sexta, a desgraçada perde a cabeça e no lugar, brotam chamas que soltam faíscas pelo caminho. A criatura corre sem destino pelos campos, soltando relinchos assustadores. Não possuí uma natureza violenta, mas qualquer um que entrar em seu caminho pode sofrer algum tipo de violência ou enlouquecer.
 
 
