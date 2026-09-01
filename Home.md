@@ -37,7 +37,7 @@ Tiago de Brito Valente
 
 
 
-Mostra Cultura: Sistema Informativo sobre o Brasil
+**Mostra Cultura: Sistema Informativo sobre o Brasil
 
 
 
@@ -47,7 +47,7 @@ Prof. Orientador: Nilson José Alcides
 
 
 SÃO PAULO
-2026
+2026**
 
 
 
@@ -303,18 +303,18 @@ O grande momento da virada aconteceu em 1932:
 
 ## Danças típicas brasileiras
 
-**Samba:** surgiu no início do século XX no Rio de Janeiro, tem raízes africanas que vieram através de escravos, principalmente na Bahia (candomblé e batuques). Existem várias variações: samba de gafieira, samba-enredo (utilizado nos desfiles das escolas), samba-canção e pagode. É praticado em par ou solo, com movimentos de quadril e passos rápidos dos pés. Considerado um Patrimônio Cultural Imaterial do Brasil e um grande símbolo de identidade nacional no exterior.
+** Samba: ** surgiu no início do século XX no Rio de Janeiro, tem raízes africanas que vieram através de escravos, principalmente na Bahia (candomblé e batuques). Existem várias variações: samba de gafieira, samba-enredo (utilizado nos desfiles das escolas), samba-canção e pagode. É praticado em par ou solo, com movimentos de quadril e passos rápidos dos pés. Considerado um Patrimônio Cultural Imaterial do Brasil e um grande símbolo de identidade nacional no exterior.
 
 **Frevo: **surgiu em Recife, Pernambuco, no final do século XIX, misturando marchas militares, maxixe e capoeira. A origem do nome vem de “ferver” (fervo), referindo-se à energia elétrica da dança. Os dançarinos usam uma pequena sombrinha colorida como acessório de equilíbrio e expressão, e os movimentos incluem saltos, quedas rápidas e contorções corporais. Reconhecido pela UNESCO como um Patrimônio Cultural Imaterial da Humanidade em 2012.
 
-**Forró:** a origem de seu nome é controversa, pois há duas teorias. Uma diz vir de “for all” (festa aberta a todos), mas linguistas apontam origem em termos africanos como “forrobodó”. É praticado em par, bem próximo, com passos laterais marcados. O Forró tradicional (também chamado de “pé de serra) utiliza sanfona, zabumba e triângulo.
+** Forró: ** a origem de seu nome é controversa, pois há duas teorias. Uma diz vir de “for all” (festa aberta a todos), mas linguistas apontam origem em termos africanos como “forrobodó”. É praticado em par, bem próximo, com passos laterais marcados. O Forró tradicional (também chamado de “pé de serra) utiliza sanfona, zabumba e triângulo.
 
-**Xaxado:** possuí origem de guerra, que surgiu no sertão de Pernambuco e Alagoas, ligado aos grupos de cangaceiros liderados por Lampião. Os dançarinos, pela tradição homens, se movem em fila ou roda, arrastando os pés no chão (origem do nome vem do som “xaxa” produzido) e às vezes portam facões ou rifles como simbologia da vida de luta no sertão.
+** Xaxado: ** possuí origem de guerra, que surgiu no sertão de Pernambuco e Alagoas, ligado aos grupos de cangaceiros liderados por Lampião. Os dançarinos, pela tradição homens, se movem em fila ou roda, arrastando os pés no chão (origem do nome vem do som “xaxa” produzido) e às vezes portam facões ou rifles como simbologia da vida de luta no sertão.
 
-**Balão:** desenvolvido e popularizado por Luiz Gonzaga nas décadas de 1940-1950, é um gênero musical e dança, tornando-se um símbolo da cultura nordestina em todo o Brasil, especialmente com sanfona, zabumba e triângulo, os mesmos instrumentos do forró, com o qual o baião tem forte parentesco.
+** Balão: ** desenvolvido e popularizado por Luiz Gonzaga nas décadas de 1940-1950, é um gênero musical e dança, tornando-se um símbolo da cultura nordestina em todo o Brasil, especialmente com sanfona, zabumba e triângulo, os mesmos instrumentos do forró, com o qual o baião tem forte parentesco.
 Maracatu: uma manifestação afro-brasileira de Pernambuco com duas vertentes principais: o Maracatu Nação (ou de baque virado), com cortejo real (rei, rainha, dama do aço) e possuí ligação com o candomblé; e o Maracatu Rural (baque solto), mais ligado à cultura de cana-de-açúcar. 
 
-**Samba de Roda: **possuí tradição baiana do Recôncavo, uma das raízes mais antigas do samba urbano carioca. Feita em roda, com percussão, canto e passos de dança individuais no centro do círculo, acompanhada de pandeiro, viola machete e atabaque. Reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade em 2005.
+** Samba de Roda: **possuí tradição baiana do Recôncavo, uma das raízes mais antigas do samba urbano carioca. Feita em roda, com percussão, canto e passos de dança individuais no centro do círculo, acompanhada de pandeiro, viola machete e atabaque. Reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade em 2005.
 
 
 ***
